@@ -1,0 +1,56 @@
+{
+  "pages": [
+    {
+      "path": "pages/scan/scan",
+      "style": {
+        "navigationBarTitleText": "蓝牙锁检测",
+        "navigationBarBackgroundColor": "#1a73e8",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#f0f2f5"
+      }
+    },
+    {
+      "path": "pages/control/control",
+      "style": {
+        "navigationBarTitleText": "锁控制",
+        "navigationBarBackgroundColor": "#1a73e8",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#f0f2f5"
+      }
+    },
+    {
+      "path": "pages/status/status",
+      "style": {
+        "navigationBarTitleText": "锁状态信息",
+        "navigationBarBackgroundColor": "#1a73e8",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#f0f2f5"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "蓝牙锁检测",
+    "navigationBarBackgroundColor": "#1a73e8",
+    "backgroundColor": "#f0f2f5",
+    "app-plus": {
+      "background": "#f0f2f5"
+    }
+  },
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#1a73e8",
+    "backgroundColor": "#fff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/scan/scan",
+        "text": "扫描设备"
+      },
+      {
+        "pagePath": "pages/status/status",
+        "text": "锁状态"
+      }
+    ]
+  }
+}
